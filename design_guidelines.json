@@ -1,0 +1,85 @@
+{
+  "theme": "light",
+  "archetype": "1 (Organic & Earthy) - Warm Pizza Variant",
+  "colors": {
+    "background": "#FCFBF7",
+    "surface": "#FFFFFF",
+    "primary": "#E63946",
+    "primary_hover": "#D62828",
+    "secondary": "#F4A261",
+    "accent": "#2A9D8F",
+    "text_main": "#264653",
+    "text_muted": "#6D6875",
+    "border": "#E5E5E5",
+    "error": "#E63946",
+    "success": "#2A9D8F",
+    "warning": "#E9C46A"
+  },
+  "typography": {
+    "headings_font": "Outfit",
+    "body_font": "Manrope",
+    "h1": "text-4xl sm:text-5xl lg:text-6xl tracking-tight font-bold text-text_main",
+    "h2": "text-2xl sm:text-3xl lg:text-4xl tracking-tight font-semibold text-text_main",
+    "h3": "text-xl sm:text-2xl font-medium text-text_main",
+    "body": "text-base leading-relaxed text-text_main",
+    "label": "text-xs tracking-[0.2em] uppercase font-bold text-text_muted"
+  },
+  "spacing_and_layout": {
+    "container_padding": "p-6 md:p-12 lg:p-24",
+    "grid_gap_wide": "gap-8 lg:gap-12",
+    "grid_gap_tight": "gap-4 lg:gap-6",
+    "radius": "rounded-2xl",
+    "radius_small": "rounded-lg",
+    "shadow_ambient": "shadow-[0_8px_30px_rgb(0,0,0,0.04)]",
+    "shadow_hover": "shadow-[0_20px_40px_rgb(0,0,0,0.08)]",
+    "layout_strategy": "Use Bento grid (Tetris style) for user pizza builder to make it engaging. Use Control Room grid (dense, cardless or flat) for Admin Dashboard."
+  },
+  "components": {
+    "buttons": "Rounded-full for main CTAs to convey an approachable, organic feel. Use primary color for main actions with white text. Apply scale-105 on hover.",
+    "inputs": "Shadcn standard but customized: rounded-xl, light gray background (#F8F9FA), no harsh black rings on focus (use primary or accent color ring).",
+    "cards": "Neumorphism mix: pure white background (#FFFFFF) against the off-white page background (#FCFBF7), 1px subtle border (border-black/5), soft ambient shadow.",
+    "tables": "Admin dashboard: Clean, cardless tables. White background, border-b only for rows to reduce visual noise.",
+    "navigation": "Sticky header with crystal glassmorphism (backdrop-blur-xl bg-white/80). Bottom border border-black/5. Include Logo, Navigation Links, Profile/Cart."
+  },
+  "motion": {
+    "hover_state": "Slight lift (-translate-y-1) and scale up (scale-105) for pizza ingredients cards.",
+    "transitions": "Use 'transition-all duration-300 ease-out' globally for smooth interactions.",
+    "builder_animation": "When an ingredient is added, flash the accent color (Basil Green) on the selection card or show a tiny checkmark pop animation."
+  },
+  "icons": {
+    "library": "lucide-react",
+    "style": "Stroke width 2, rounded edges."
+  },
+  "media": {
+    "hero_image": {
+      "url": "https://images.unsplash.com/photo-1689793600481-554512b7bab6?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjAzOTB8MHwxfHNlYXJjaHw0fHxhcnRpc2FuYWwlMjBwaXp6YSUyMHdhcm0lMjBsaWdodGluZ3xlbnwwfHx8fDE3NzQ3NzM1NTB8MA&ixlib=rb-4.1.0&q=85",
+      "description": "Artisanal pizza in warm lighting for the login/registration background.",
+      "category": "hero"
+    },
+    "ingredients_bg": {
+      "url": "https://images.unsplash.com/photo-1768726847641-be53c7c8f35e?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NTY2Nzh8MHwxfHNlYXJjaHwxfHxwaXp6YSUyMGluZ3JlZGllbnRzJTIwZG91Z2glMjBzYXVjZSUyMGNoZWVzZXxlbnwwfHx8fDE3NzQ3NzM1NTF8MA&ixlib=rb-4.1.0&q=85",
+      "description": "Fresh pizza ingredients spread on a table, useful for the builder placeholder or admin inventory background.",
+      "category": "background"
+    },
+    "pizza_slice": {
+      "url": "https://images.pexels.com/photos/34052615/pexels-photo-34052615.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "description": "A mouthwatering slice of cheese pizza, great for empty states or success screens.",
+      "category": "illustration"
+    },
+    "chef_cooking": {
+      "url": "https://images.pexels.com/photos/30971782/pexels-photo-30971782.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "description": "A chef tossing pizza dough, suitable for about page or order in kitchen status.",
+      "category": "status_illustration"
+    }
+  },
+  "instructions_to_main_agent": [
+    "Use standard HTML/Tailwind for the landing and pizza builder layouts to allow asymmetry and overlaps. Use Shadcn exclusively for complex interactive logic like Select, Forms, Dialogs, Dropdowns.",
+    "In the Custom Pizza Builder, use a split layout: Left side fixed visual/summary of the pizza, Right side scrolling bento options for Base, Sauce, Cheese, Veggies.",
+    "In the Admin Dashboard, use the 'Control Room' grid layout: tight gaps, utilizing full height for metrics, charts, and recent orders feed.",
+    "Implement Razorpay checkout using the test mode integration. After successful payment, redirect to an Order Tracking dashboard.",
+    "Order Tracking page should have a visual stepper (Order Received -> In Kitchen -> Sent to Delivery) updating in real-time.",
+    "Inventory system must have a threshold check logic. Provide a visual alert on the admin dashboard and a mocked email notification function when stock (e.g., base < 20) is low.",
+    "CRITICAL: All interactive and key informational elements MUST include a `data-testid` attribute (e.g., data-testid='checkout-button', data-testid='pizza-base-select').",
+    "Follow the defined color palette rigorously. Map primary to #E63946 (Tomato) and accent to #2A9D8F (Basil)."
+  ]
+}
